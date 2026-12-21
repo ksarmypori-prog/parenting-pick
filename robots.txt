@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ksarmypori-prog.github.io/parenting-pick/sitemap.xml
